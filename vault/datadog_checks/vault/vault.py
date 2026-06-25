@@ -85,11 +85,21 @@ class Vault(OpenMetricsBaseCheck):
         self.check_initializations.append(self.parse_config)
 
         self._metric_transformers = {
+            'vault_route_alias_lookahead_*': self.transform_route_metrics,
             'vault_route_create_*': self.transform_route_metrics,
             'vault_route_delete_*': self.transform_route_metrics,
+            'vault_route_header_*': self.transform_route_metrics,
+            'vault_route_help_*': self.transform_route_metrics,
             'vault_route_list_*': self.transform_route_metrics,
+            'vault_route_patch_*': self.transform_route_metrics,
             'vault_route_read_*': self.transform_route_metrics,
+            'vault_route_recover_*': self.transform_route_metrics,
+            'vault_route_renew_*': self.transform_route_metrics,
+            'vault_route_resolve_role_*': self.transform_route_metrics,
+            'vault_route_revoke_*': self.transform_route_metrics,
             'vault_route_rollback_*': self.transform_route_metrics,
+            'vault_route_rotate_*': self.transform_route_metrics,
+            'vault_route_update_*': self.transform_route_metrics,
         }
 
     def check(self, _):

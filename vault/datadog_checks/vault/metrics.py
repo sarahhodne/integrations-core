@@ -433,11 +433,21 @@ METRIC_ROLLBACK_COMPAT_MAP = {
 }
 
 ROUTE_METRICS_TO_TRANSFORM = [
+    'vault_route_alias_lookahead_',
     'vault_route_create_',
     'vault_route_delete_',
+    'vault_route_header_',
+    'vault_route_help_',
     'vault_route_list_',
+    'vault_route_patch_',
     'vault_route_read_',
+    'vault_route_recover_',
+    'vault_route_renew_',
+    'vault_route_resolve_role_',
+    'vault_route_revoke_',
     'vault_route_rollback_',
+    'vault_route_rotate_',
+    'vault_route_update_',
 ]
 
 KNOWN_GAUGES = {'vault_runtime_free_count', 'vault_runtime_malloc_count', 'vault_wal_gc_total'}
